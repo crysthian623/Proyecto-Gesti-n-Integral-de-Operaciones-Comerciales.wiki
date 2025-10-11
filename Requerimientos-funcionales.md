@@ -7,6 +7,5 @@
 |RF-05||El sistema debe validar la existencia de stock suficiente antes de confirmar el registro de una venta.|
 |RF-06||El sistema debe permitir consultar el inventario actual en tiempo real, mostrando productos disponibles, agotados y con stock bajo.|
 |RF-07|Reportes e Indicadores|El sistema debe generar un reporte de ventas totales en un período determinado (diario, semanal, mensual).|
-|RF-08|Dashboard de Operadores|El sistema debe calcular y mostrar el indicador de rotación de inventario para los productos.|
-|RF-09|Anticipación de eventos|El sistema debe aprovechar la información pasada para predecir problemas que puedan ocurrir.|
-|RF-10|Auditoría de Operadores|El sistema debe proveer una visión histórica de todas las operaciones (compras, montos) realizadas con un cliente específico.|
+|RF-08||El sistema debe calcular y mostrar el indicador de rotación de inventario para los productos.|
+|RF-09||El sistema debe proveer una visión histórica de todas las operaciones (compras, montos) realizadas con un cliente específico.|
