@@ -1,4 +1,4 @@
-|ID|Requerimiento RF|Descripción|
+|ID  |Requerimiento RF|Descripción|
 |-|-|-|
 |RF-01|Gestión de Datos Maestros|El sistema debe permitir registrar, consultar, modificar y desactivar la información de los clientes (como nombre, contacto, historial).|
 |RF-02||El sistema debe permitir gestionar el catálogo de productos (alta, baja, modificación), incluyendo información como nombre, SKU, precio y stock inicial.|
