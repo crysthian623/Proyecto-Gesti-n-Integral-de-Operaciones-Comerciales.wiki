@@ -1,6 +1,6 @@
 Proyecto de Gestión Integral de Operaciones Comerciales
 
-**Integrantes**
+**Integrantes:**
 
 Crysthian Escobar Herrera
 
