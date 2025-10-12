@@ -18,16 +18,19 @@ HU05: Como director comercial, quiero acceder a un dashboard con las ventas tota
 HU06: Como ejecutivo de ventas, quiero ver el historial completo de compras de un cliente, para conocer sus preferencias y ofrecerle productos relacionados.
 
 Gestión de Maestros
+
 HU07: Como administrador, quiero registrar y mantener la información básica de los productos (código, nombre, precio, stock inicial), para tener el catálogo actualizado.
 
 HU08: Como administrador, quiero gestionar la información de clientes (datos de contacto, identificación), para mantener una base de datos confiable.
 
 Control de Operaciones
+
 HU09: Como vendedor, quiero poder anular una venta registrada por error, para corregir transacciones y restablecer el inventario.
 
 HU10: Como gerente, quiero tener control de acceso diferenciado (vendedor/administrador/gerente), para proteger la integridad de la información.
 
 Reportes Avanzados
+
 HU11: Como director comercial, quiero identificar los top 5 clientes por volumen de compras, para focalizar estrategias de fidelización.
 
 HU12: Como gerente de operaciones, quiero recibir alertas de stock mínimo por producto, para planificar reposiciones oportunas.
