@@ -1,4 +1,4 @@
-|Requerimiento RNF|ID|Descripción|
+|ID|Requerimiento RNF|Descripción|
 |-|-|-|
 |RNF-01|Rendimiento|El sistema debe ser capaz de registrar una venta y actualizar el inventario en menos de 3 segundos bajo una carga de 10 usuarios concurrentes.|
 |RNF-02|Escalabilidad|La arquitectura del sistema debe estar preparada para una futura migración a una base de datos cliente-servidor (ej. PostgreSQL) sin cambios mayores en la lógica de la aplicación.|
